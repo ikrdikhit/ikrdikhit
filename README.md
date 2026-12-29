@@ -1,6 +1,6 @@
-<a href="./art/README.md"><img src="./art/skyline.svg" width="100%" alt="My public commit history as a city. Taller buildings mean more commits. The sky changes with Indian time."></a>
+<a href="https://github.com/ikrdikhit/ikrdikhit/blob/profile-skyline/README.md"><img src="https://raw.githubusercontent.com/ikrdikhit/ikrdikhit/profile-skyline/skyline.svg" width="100%" alt="My public commit history as a city. Taller buildings mean more commits. The sky changes with Indian time."></a>
 
-<samp>↑ my commits built this. <a href="./art/README.md#how-to-read-the-city">why the train?</a></samp>
+<samp>↑ my commits built this. <a href="https://github.com/ikrdikhit/ikrdikhit/blob/profile-skyline/README.md#how-to-read-the-city">why the train?</a></samp>
 
 <a href="https://posterium.xyz/build" title="Try the poster editor"><img align="right" width="13%" src="./art/hot-take.svg" alt="Hot Take, a fictional movie poster. A cursor moves the rating off the chilli’s face."></a>
 
