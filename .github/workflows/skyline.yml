@@ -1,0 +1,29 @@
+name: Skyline clock
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['art/**', '.github/workflows/skyline.yml', 'README.md']
+  schedule:
+    # 06:00, 17:00 and 21:00 IST. Times here are UTC.
+    - cron: '30 0,11,15 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-skyline
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'ikrdikhit/ikrdikhit' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Draw and publish the current Indian sky
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash art/publish.sh

@@ -1,91 +1,45 @@
-<div align="center">
+<a href="./art/README.md"><img src="./art/skyline.svg" width="100%" alt="My public commit history as a city. Taller buildings mean more commits. The sky changes with Indian time."></a>
 
-<a href="https://ikrdikhit.is-a.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=hey%2C+i'm+dikhit+%F0%9F%91%8B;self-taught+developer;building+for+the+web" alt="Typing SVG" />
-</a>
+<samp>↑ my commits built this. <a href="./art/README.md#how-to-read-the-city">why the train?</a></samp>
 
-<br/>
+<a href="https://posterium.xyz/build" title="Try the poster editor"><img align="right" width="13%" src="./art/hot-take.svg" alt="Hot Take, a fictional movie poster. A cursor moves the rating off the chilli’s face."></a>
 
-[![Portfolio](https://img.shields.io/badge/ikrdikhit.is--a.dev-0D1117?style=for-the-badge&logo=cloudflare&logoColor=white)](https://ikrdikhit.is-a.dev)&nbsp;
+### hey, i'm dikhit. &nbsp;<a href="https://ikrdikhit.is-a.dev" title="Visit my portfolio"><img align="center" width="126" height="28" src="./art/portfolio.svg" alt="Portfolio"></a>
 
-[![SpicyDevs](https://img.shields.io/badge/🌶️_SpicyDevs-0D1117?style=for-the-badge)](https://spicydevs.js.org)&nbsp;
-[![X](https://img.shields.io/badge/Twitter-0D1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ikrdikhit)&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=e1306c)](https://instagram.com/ikrdikhit)&nbsp;
-[![Discord](https://img.shields.io/badge/Discord-0D1117?style=for-the-badge&logo=discord&logoColor=5865F2)](https://discord.com/users/709311435314036827)
-[![Email](https://img.shields.io/badge/@_Email-0D1117?style=for-the-badge)](mailto:dikhitdas@outlook.com)&nbsp;
-[![Sponsor](https://img.shields.io/badge/Sponsor-0D1117?style=for-the-badge&logo=github-sponsors&logoColor=ea4aaa)](https://github.com/sponsors/ikrdikhit)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-0D1117?style=for-the-badge&logo=buymeacoffee&logoColor=FFDD00)](https://buymeacoffee.com/dikhit)
+Discord bots got me into coding. I co-founded [SpicyDevs](https://spicydevs.js.org) in 2022.
 
-[![Discord Server](https://img.shields.io/discord/990483604532502538?style=for-the-badge&logo=discord&logoColor=5865F2&label=SpicyDevs&labelColor=0D1117&color=0D1117)](https://spicydevs.js.org/discord)
+I'm building [Posterium](https://posterium.xyz/) to put IMDb ratings on movie posters in Jellyfin. You can drag the score around until it's off the lead actor's forehead.
 
-</div>
+<!-- keys:start -->
+<p>
+  <a href="https://github.com/ikrdikhit/ikrdikhit.github.io/blob/e13176e30edab82268bac24175773187e94f6c9d/src/context/ThemeContext.tsx#L13-L39" title="Switching themes on my site"><img src="./art/keys/ts.svg" width="120" height="30" alt="TypeScript"></a>
+  <a href="https://github.com/SpicyDevs/posterium-frontend/blob/f2ee768f8226b352b2749228d57edd6f66a7c199/src/builder/components/PreviewCanvas.tsx#L189-L240" title="The preview canvas in Posterium"><img src="./art/keys/react.svg" width="81" height="30" alt="React"></a>
+  <a href="https://github.com/SpicyDevs/posterium-frontend/blob/261dbaf43dcfcf9ccdf35da3396bd2abac0855b8/src/pages/build.astro#L40-L58" title="How Posterium loads the editor"><img src="./art/keys/astro.svg" width="87" height="30" alt="Astro"></a>
+  <a href="https://github.com/ikrdikhit/ikrdikhit.github.io/blob/7a59b88cd189dd84b8591ebe749e2c9b5c565b70/src/index.css#L91-L115" title="The theme in my portfolio"><img src="./art/keys/tailwind.svg" width="123" height="30" alt="Tailwind"></a>
+  <a href="./art/skyline.mjs" title="How I draw this skyline"><img src="./art/keys/node.svg" width="94" height="30" alt="Node.js"></a>
+  <a href="https://ikrdikhit.is-a.dev/blogs/mastering-fonts-and-fontconfig-on-linux" title="My guide to fonts on Linux"><img src="./art/keys/linux.svg" width="78" height="30" alt="Linux"></a>
+  <br>
+  <a href="https://github.com/SpicyDevs/posterium-backend/blob/1e1a14075e35e2ad074b1d1e207a3563fdbdfe48/api/modules/poster/renderer/composites/titleElement.js#L27-L83" title="Wrapping movie titles in Posterium"><img src="./art/keys/js.svg" width="120" height="30" alt="JavaScript"></a>
+  <a href="https://github.com/ikrdikhit/ikrdikhit.github.io/blob/7a59b88cd189dd84b8591ebe749e2c9b5c565b70/vite.config.ts#L18-L53" title="My portfolio HTML plugin"><img src="./art/keys/vite.svg" width="81" height="30" alt="Vite"></a>
+  <a href="https://github.com/SpicyDevs/posterium-frontend/blob/f2ee768f8226b352b2749228d57edd6f66a7c199/src/lib/seo.test.ts#L20-L48" title="Tests for Posterium’s FAQ markup"><img src="./art/keys/vitest.svg" width="87" height="30" alt="Vitest"></a>
+  <a href="https://github.com/SpicyDevs/posterium-frontend/blob/f2ee768f8226b352b2749228d57edd6f66a7c199/wrangler.jsonc#L5-L26" title="Posterium’s deployment settings"><img src="./art/keys/cloud.svg" width="123" height="30" alt="Cloudflare"></a>
+  <a href="https://github.com/SpicyDevs/posterium-backend/blob/1e1a14075e35e2ad074b1d1e207a3563fdbdfe48/database/poster.js#L49-L83" title="The movie poster cache in D1"><img src="./art/keys/sql.svg" width="94" height="30" alt="SQL"></a>
+  <a href="./art/publish.sh" title="How the gallery is published"><img src="./art/keys/bash.svg" width="78" height="30" alt="Bash"></a>
+</p>
+<!-- keys:end -->
 
-<br/>
+<details>
+<summary>What does <code>'🌶︎' === '🌶️'</code> return?</summary>
 
-```ts
-const dikhit = {
-  role     : "Developer @ SpicyDevs",
-  crafts   : ["web dev", "discord bots", "ui/ux", "open source", "freelance"],
-  writing  : "occasionally at ikrdikhit.is-a.dev/blogs",
-  contact  : "dikhitdas@outlook.com",
-};
+`false`. The peppers can look identical. An invisible character asks for text in the first string and emoji in the second.
+
+```js
+'🌶︎'.codePointAt(2).toString(16) // 'fe0e'
+'🌶️'.codePointAt(2).toString(16) // 'fe0f'
 ```
 
-- 🔭 &nbsp;Building **[Posterium](https://posters.spicydevs.xyz/)**
-- 💼 &nbsp;Developer at **[SpicyDevs](https://spicydevs.js.org)** — a community of passionate builders
-- 🤝 &nbsp;Open to collabs, open-source contributions, and interesting freelance work
+I covered this in [section 10 of my Linux font guide](https://ikrdikhit.is-a.dev/blogs/mastering-fonts-and-fontconfig-on-linux) while trying to get Firefox to show a red pepper.
 
-<br/>
+</details>
 
-### 💻 Tech Stack & Tools
-
-**Languages** <br>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,py,php,lua,bash" />
-
-**Frontend & Frameworks** <br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,bootstrap,framer" />
-
-**Backend & Databases** <br>
-<img src="https://skillicons.dev/icons?i=nodejs,mongodb,postgres,mysql,sqlite,redis" />
-
-**DevOps, Hosting & OS** <br>
-<img src="https://skillicons.dev/icons?i=linux,arch,docker,git,github,vercel,cloudflare" />
-
-**Tools & Design** <br>
-<img src="https://skillicons.dev/icons?i=neovim,vscode,npm,figma,discord,jest,vitest" />
-
-<br/>
-
-### 🧠 Core Competencies & Other Tools
-* **Design & UX:** Figma, GIMP, UI/UX Design, Prototyping, Typography, Motion Graphics, Photo/Video Editing, Spriting
-* **Tooling & Code Quality:** Prettier, Git/GitHub, Unit Testing
-* **Concepts & Methodologies:** AI Integrations, Prompt Engineering, JSON/REST APIs
-
-<br/>
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ikrdikhit&hide_border=true&background=0d1117&ring=a78bfa&fire=ff6b6b&currStreakLabel=a78bfa&stroke=0d1117&sideLabels=c9d1d9&dates=c9d1d9&currStreakNum=ffffff&sideNums=ffffff" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ikrdikhit&bg_color=0d1117&color=a78bfa&line=a78bfa&point=ffffff&area=true&area_color=a78bfa&hide_border=true" width="100%" />
-
-</div>
-
-<br/>
-
-### 🎧 Discord Status
-
-<div align="center">
-
-[![Discord](https://lanyard.cnrad.dev/api/709311435314036827?showDisplayName=true&bg=0d1117&animated=true&idleMessage=Probably+busy+with+something...&borderRadius=10px)](https://discordapp.com/users/709311435314036827)
-
-<br/>
-<br/>
-
-*stay hungry, stay brave.*
-
-</div>
+<samp><a href="https://ikrdikhit.is-a.dev/blogs">writing</a> · <a href="mailto:dikhit@proton.me">email</a> · <a href="https://x.com/ikrdikhit">x</a> · <a href="https://github.com/sponsors/ikrdikhit">sponsor</a> · <a href="https://buymeacoffee.com/dikhit" title="Buy me a coffee"><img align="center" width="21" height="24" src="./art/coffee.svg" alt="Buy me a coffee"> coffee</a></samp>
