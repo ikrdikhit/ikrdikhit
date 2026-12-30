@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="1440" height="320" shape-rendering="crispEdges" role="img" aria-labelledby="title">
 <title id="title">Dikhit's commit skyline · midnight in India · 385 public commits · 3 stars</title>
-<desc>Four rail cars carry 28 days of activity through 2026-12-29. Gold windows mark days with commits. The moon is a waning gibbous.</desc>
-<metadata>{"stars":3,"buildings":[{"from":"2024-01","to":"2024-02","commits":36},{"from":"2024-03","to":"2024-04","commits":41},{"from":"2024-05","to":"2024-06","commits":1},{"from":"2024-07","to":"2024-08","commits":0},{"from":"2024-09","to":"2024-10","commits":0},{"from":"2024-11","to":"2024-12","commits":3},{"from":"2025-01","to":"2025-02","commits":0},{"from":"2025-03","to":"2025-04","commits":19},{"from":"2025-05","to":"2025-06","commits":0},{"from":"2025-07","to":"2025-08","commits":0},{"from":"2025-09","to":"2025-10","commits":0},{"from":"2025-11","to":"2025-12","commits":0},{"from":"2026-01","to":"2026-02","commits":67},{"from":"2026-03","to":"2026-04","commits":123},{"from":"2026-05","to":"2026-06","commits":36},{"from":"2026-07","to":"2026-08","commits":53},{"from":"2026-09","to":"2026-10","commits":0},{"from":"2026-11","to":"2026-12","commits":6}],"recent":[0,0,4,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],"through":"2026-12-29","moon":{"date":"2026-12-29","degrees":255,"estimated":false},"space":{"kp":2.33,"time":"2026-12-29T12:00:00.000Z"}}</metadata>
+<desc>Four rail cars carry 28 days of activity through 2026-12-30. Gold windows mark days with commits. The moon is a last quarter.</desc>
+<metadata>{"stars":3,"buildings":[{"from":"2024-01","to":"2024-02","commits":36},{"from":"2024-03","to":"2024-04","commits":41},{"from":"2024-05","to":"2024-06","commits":1},{"from":"2024-07","to":"2024-08","commits":0},{"from":"2024-09","to":"2024-10","commits":0},{"from":"2024-11","to":"2024-12","commits":3},{"from":"2025-01","to":"2025-02","commits":0},{"from":"2025-03","to":"2025-04","commits":19},{"from":"2025-05","to":"2025-06","commits":0},{"from":"2025-07","to":"2025-08","commits":0},{"from":"2025-09","to":"2025-10","commits":0},{"from":"2025-11","to":"2025-12","commits":0},{"from":"2026-01","to":"2026-02","commits":67},{"from":"2026-03","to":"2026-04","commits":123},{"from":"2026-05","to":"2026-06","commits":36},{"from":"2026-07","to":"2026-08","commits":53},{"from":"2026-09","to":"2026-10","commits":0},{"from":"2026-11","to":"2026-12","commits":6}],"recent":[0,4,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0],"through":"2026-12-30","moon":{"date":"2026-12-30","degrees":268,"estimated":false},"space":{"kp":3.33,"time":"2026-12-30T03:00:00.000Z"}}</metadata>
 <defs><clipPath id="tracks"><rect x="0" y="59" width="272" height="15"/></clipPath></defs>
 <style>
 .closed{opacity:1}.open{opacity:0}
@@ -50,18 +50,18 @@
 <path fill="#7066a1" d="M0 40h360v6h-360z"/>
 <path fill="#996fa7" d="M0 46h360v7h-360z"/>
 <path fill="#c585a0" d="M0 53h360v27h-360z"/>
-<g><title>waning gibbous · 2026-12-29</title>
+<g><title>last quarter · 2026-12-30</title>
 <g opacity=".09">
 <path fill="#88cafa" d="M151 2h1v1h-1zM146 3h11v1h-11zM143 4h17v1h-17zM142 5h19v1h-19zM141 6h21v1h-21zM139 7h25v1h-25zM139 8h25v1h-25zM138 9h27v1h-27zM137 10h29v1h-29zM136 11h31v1h-31zM136 12h31v1h-31zM136 13h31v1h-31zM135 14h33v1h-33zM135 15h33v1h-33zM135 16h33v1h-33zM135 17h33v1h-33zM135 18h33v1h-33zM134 19h35v1h-35zM135 20h33v1h-33zM135 21h33v1h-33zM135 22h33v1h-33zM135 23h33v1h-33zM135 24h33v1h-33zM136 25h31v1h-31zM136 26h31v1h-31zM136 27h31v1h-31zM137 28h29v1h-29zM138 29h27v1h-27zM139 30h25v1h-25zM139 31h25v1h-25zM141 32h21v1h-21zM142 33h19v1h-19zM143 34h17v1h-17zM146 35h11v1h-11zM151 36h1v1h-1z"/>
 </g>
 <g opacity=".14">
 <path fill="#8ee4ff" d="M151 5h1v1h-1zM146 6h11v1h-11zM144 7h15v1h-15zM143 8h17v1h-17zM142 9h19v1h-19zM141 10h21v1h-21zM140 11h23v1h-23zM139 12h25v1h-25zM139 13h25v1h-25zM138 14h27v1h-27zM138 15h27v1h-27zM138 16h27v1h-27zM138 17h27v1h-27zM138 18h27v1h-27zM137 19h29v1h-29zM138 20h27v1h-27zM138 21h27v1h-27zM138 22h27v1h-27zM138 23h27v1h-27zM138 24h27v1h-27zM139 25h25v1h-25zM139 26h25v1h-25zM140 27h23v1h-23zM141 28h21v1h-21zM142 29h19v1h-19zM143 30h17v1h-17zM144 31h15v1h-15zM146 32h11v1h-11zM151 33h1v1h-1z"/>
 </g>
-<path fill="#344b86" d="M152 9h3v1h-3zM153 10h4v1h-4zM153 11h5v1h-5zM153 12h6v1h-6zM154 13h6v1h-6zM154 14h7v1h-7zM154 15h7v1h-7zM154 16h8v1h-8zM154 17h8v1h-8zM154 18h8v1h-8zM154 19h8v1h-8zM154 20h8v1h-8zM154 21h8v1h-8zM154 22h8v1h-8zM154 23h7v1h-7zM154 24h7v1h-7zM154 25h6v1h-6zM153 26h6v1h-6z"/>
-<path fill="#e0f8f9" d="M148 9h4v1h-4zM146 10h7v1h-7zM145 11h8v1h-8zM144 12h9v1h-9zM143 13h11v1h-11zM142 14h12v1h-12zM142 15h12v1h-12zM141 16h13v1h-13zM141 17h13v1h-13zM141 18h13v1h-13zM141 19h13v1h-13zM141 20h13v1h-13zM141 21h13v1h-13zM141 22h13v1h-13zM142 23h12v1h-12zM142 24h12v1h-12z"/>
-<path fill="#b5e6ef" d="M143 25h11v1h-11zM144 26h9v1h-9z"/>
-<path fill="#2d427d" d="M153 27h5v1h-5zM153 28h4v1h-4zM152 29h3v1h-3z"/>
-<path fill="#98c9e9" d="M145 27h8v1h-8zM146 28h7v1h-7zM148 29h4v1h-4z"/>
+<path fill="#344b86" d="M152 9h3v1h-3zM152 10h5v1h-5zM152 11h6v1h-6zM152 12h7v1h-7zM152 13h8v1h-8zM152 14h9v1h-9zM152 15h9v1h-9zM152 16h10v1h-10zM152 17h10v1h-10zM152 18h10v1h-10zM152 19h10v1h-10zM152 20h10v1h-10zM152 21h10v1h-10zM152 22h10v1h-10zM152 23h9v1h-9zM152 24h9v1h-9zM152 25h8v1h-8zM152 26h7v1h-7z"/>
+<path fill="#e0f8f9" d="M148 9h4v1h-4zM146 10h6v1h-6zM145 11h7v1h-7zM144 12h8v1h-8zM143 13h9v1h-9zM142 14h10v1h-10zM142 15h10v1h-10zM141 16h11v1h-11zM141 17h11v1h-11zM141 18h11v1h-11zM141 19h11v1h-11zM141 20h11v1h-11zM141 21h11v1h-11zM141 22h11v1h-11zM142 23h10v1h-10zM142 24h10v1h-10z"/>
+<path fill="#b5e6ef" d="M143 25h9v1h-9zM144 26h8v1h-8z"/>
+<path fill="#2d427d" d="M152 27h6v1h-6zM152 28h5v1h-5zM152 29h3v1h-3z"/>
+<path fill="#98c9e9" d="M145 27h7v1h-7zM146 28h6v1h-6zM148 29h4v1h-4z"/>
 <g opacity=".16">
 <path fill="#4e81ac" d="M146 16h1v1h-1zM145 17h3v1h-3zM144 18h5v1h-5zM145 19h3v1h-3zM146 20h1v1h-1zM149 22h1v1h-1zM148 23h3v1h-3zM149 24h1v1h-1zM155 13h1v1h-1zM154 14h3v1h-3zM155 15h1v1h-1z"/>
 </g>
@@ -335,20 +335,20 @@
 <path fill="#738aca" d="M1 62h38v9h-38z"/>
 <path fill="#aac6ee" d="M2 62h36v1h-36z"/>
 <path fill="#b14172" d="M1 68h38v2h-38z"/>
-<path fill="#141d42" d="M3 64h4v3h-4zM8 64h4v3h-4zM18 64h4v3h-4zM23 64h4v3h-4zM28 64h4v3h-4zM33 64h4v3h-4z"/>
-<path fill="#293968" d="M3 64h4v1h-4zM8 64h4v1h-4zM18 64h4v1h-4zM23 64h4v1h-4zM28 64h4v1h-4zM33 64h4v1h-4z"/>
-<path fill="#ffdc8b" d="M13 64h4v3h-4z"/>
-<path fill="#fffed8" d="M13 64h4v1h-4z"/>
+<path fill="#141d42" d="M3 64h4v3h-4zM13 64h4v3h-4zM18 64h4v3h-4zM23 64h4v3h-4zM28 64h4v3h-4zM33 64h4v3h-4z"/>
+<path fill="#293968" d="M3 64h4v1h-4zM13 64h4v1h-4zM18 64h4v1h-4zM23 64h4v1h-4zM28 64h4v1h-4zM33 64h4v1h-4z"/>
+<path fill="#ffdc8b" d="M8 64h4v3h-4z"/>
+<path fill="#fffed8" d="M8 64h4v1h-4z"/>
 </g>
 <g><title>Week 2 · 1 commits</title>
 <path fill="#090e21" d="M42 62h40v10h-40zM43 61h38v1h-38zM46 60h9v1h-9zM66 60h7v1h-7zM47 71h5v2h-5zM72 71h5v2h-5zM81 68h4v2h-4z"/>
 <path fill="#738aca" d="M43 62h38v9h-38z"/>
 <path fill="#aac6ee" d="M44 62h36v1h-36z"/>
 <path fill="#b14172" d="M43 68h38v2h-38z"/>
-<path fill="#141d42" d="M45 64h4v3h-4zM55 64h4v3h-4zM60 64h4v3h-4zM65 64h4v3h-4zM70 64h4v3h-4zM75 64h4v3h-4z"/>
-<path fill="#293968" d="M45 64h4v1h-4zM55 64h4v1h-4zM60 64h4v1h-4zM65 64h4v1h-4zM70 64h4v1h-4zM75 64h4v1h-4z"/>
-<path fill="#ffdc8b" d="M50 64h4v3h-4z"/>
-<path fill="#fffed8" d="M50 64h4v1h-4z"/>
+<path fill="#ffdc8b" d="M45 64h4v3h-4z"/>
+<path fill="#fffed8" d="M45 64h4v1h-4z"/>
+<path fill="#141d42" d="M50 64h4v3h-4zM55 64h4v3h-4zM60 64h4v3h-4zM65 64h4v3h-4zM70 64h4v3h-4zM75 64h4v3h-4z"/>
+<path fill="#293968" d="M50 64h4v1h-4zM55 64h4v1h-4zM60 64h4v1h-4zM65 64h4v1h-4zM70 64h4v1h-4zM75 64h4v1h-4z"/>
 </g>
 <g><title>Week 3 · 0 commits</title>
 <path fill="#090e21" d="M84 62h40v10h-40zM85 61h38v1h-38zM88 60h9v1h-9zM108 60h7v1h-7zM89 71h5v2h-5zM114 71h5v2h-5zM123 68h4v2h-4z"/>
@@ -363,10 +363,10 @@
 <path fill="#738aca" d="M127 62h38v9h-38z"/>
 <path fill="#aac6ee" d="M128 62h36v1h-36z"/>
 <path fill="#b14172" d="M127 68h38v2h-38z"/>
-<path fill="#141d42" d="M129 64h4v3h-4zM134 64h4v3h-4zM139 64h4v3h-4zM144 64h4v3h-4zM149 64h4v3h-4zM154 64h4v3h-4z"/>
-<path fill="#293968" d="M129 64h4v1h-4zM134 64h4v1h-4zM139 64h4v1h-4zM144 64h4v1h-4zM149 64h4v1h-4zM154 64h4v1h-4z"/>
-<path fill="#ffdc8b" d="M159 64h4v3h-4z"/>
-<path fill="#fffed8" d="M159 64h4v1h-4z"/>
+<path fill="#141d42" d="M129 64h4v3h-4zM134 64h4v3h-4zM139 64h4v3h-4zM144 64h4v3h-4zM149 64h4v3h-4zM159 64h4v3h-4z"/>
+<path fill="#293968" d="M129 64h4v1h-4zM134 64h4v1h-4zM139 64h4v1h-4zM144 64h4v1h-4zM149 64h4v1h-4zM159 64h4v1h-4z"/>
+<path fill="#ffdc8b" d="M154 64h4v3h-4z"/>
+<path fill="#fffed8" d="M154 64h4v1h-4z"/>
 </g>
 <path fill="#090e21" d="M164 64h4v7h-4z"/>
 <path fill="#738aca" d="M165 66h3v4h-3z"/>
