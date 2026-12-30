@@ -22,10 +22,10 @@
 
 **The moon** changes every night. On 30 Dec 2026 at 21:00 in India, the scene shows a last-quarter moon. I use [US Naval Observatory](https://aa.usno.navy.mil/data/api) phase times to draw it.
 
-**The northern lights** visit this fictional rooftop when [NOAA’s global Kp index](https://www.spaceweather.gov/products/planetary-k-index) reaches 5. The latest reading here was Kp 3.33 for the interval starting 30 Dec 2026 at 03:00 UTC.
+**The northern lights** visit this fictional rooftop when [NOAA’s global Kp index](https://www.spaceweather.gov/products/planetary-k-index) reaches 5. The latest reading here was Kp 3.33 for the interval starting 30 Dec 2026 at 18:00 UTC.
 
 <details>
-<summary>6 commits on 3 days in the 28 days through 30 Dec 2026</summary>
+<summary>6 commits on 3 days in the 28 days through 31 Dec 2026</summary>
 
 - 4 Dec 2026 · 4 commits
 - 10 Dec 2026 · 1 commit
