@@ -12,7 +12,7 @@
 
 ### 21:00 IST · Last train
 
-![A cat and a chilli drift off under a last-quarter moon](midnight.svg)
+![A cat and a chilli drift off under a waning crescent moon](midnight.svg)
 
 ## How to read the city
 
@@ -20,9 +20,9 @@
 
 **The train** carries four weeks. Each carriage has seven windows. A gold window means I committed code that day. The newest day is next to the headlight on the right.
 
-**The moon** changes every night. On 30 Dec 2026 at 21:00 in India, the scene shows a last-quarter moon. I use [US Naval Observatory](https://aa.usno.navy.mil/data/api) phase times to draw it.
+**The moon** changes every night. On 31 Dec 2026 at 21:00 in India, the scene shows a waning crescent moon. I use [US Naval Observatory](https://aa.usno.navy.mil/data/api) phase times to draw it.
 
-**The northern lights** visit this fictional rooftop when [NOAA’s global Kp index](https://www.spaceweather.gov/products/planetary-k-index) reaches 5. The latest reading here was Kp 3.33 for the interval starting 30 Dec 2026 at 18:00 UTC.
+**The northern lights** visit this fictional rooftop when [NOAA’s global Kp index](https://www.spaceweather.gov/products/planetary-k-index) reaches 5. The latest reading here was Kp 3.33 for the interval starting 31 Dec 2026 at 03:00 UTC.
 
 <details>
 <summary>6 commits on 3 days in the 28 days through 31 Dec 2026</summary>
