@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="1440" height="320" shape-rendering="crispEdges" role="img" aria-labelledby="title">
 <title id="title">Dikhit's commit skyline · midnight in India · 385 public commits · 3 stars</title>
 <desc>Four rail cars carry 28 days of activity through 2027-01-01. Gold windows mark days with commits. The moon is a waning crescent.</desc>
-<metadata>{"stars":3,"buildings":[{"from":"2024-01","to":"2024-02","commits":36},{"from":"2024-03","to":"2024-04","commits":41},{"from":"2024-05","to":"2024-06","commits":1},{"from":"2024-07","to":"2024-08","commits":0},{"from":"2024-09","to":"2024-10","commits":0},{"from":"2024-11","to":"2024-12","commits":3},{"from":"2025-01","to":"2025-02","commits":0},{"from":"2025-03","to":"2025-04","commits":19},{"from":"2025-05","to":"2025-06","commits":0},{"from":"2025-07","to":"2025-08","commits":0},{"from":"2025-09","to":"2025-10","commits":0},{"from":"2025-11","to":"2025-12","commits":0},{"from":"2026-01","to":"2026-02","commits":67},{"from":"2026-03","to":"2026-04","commits":123},{"from":"2026-05","to":"2026-06","commits":36},{"from":"2026-07","to":"2026-08","commits":53},{"from":"2026-09","to":"2026-10","commits":0},{"from":"2026-11","to":"2026-12","commits":6}],"recent":[0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0],"through":"2027-01-01","moon":{"date":"2026-12-31","degrees":280,"estimated":false},"space":{"kp":3.67,"time":"2026-12-31T15:00:00.000Z"}}</metadata>
+<metadata>{"stars":3,"buildings":[{"from":"2024-01","to":"2024-02","commits":36},{"from":"2024-03","to":"2024-04","commits":41},{"from":"2024-05","to":"2024-06","commits":1},{"from":"2024-07","to":"2024-08","commits":0},{"from":"2024-09","to":"2024-10","commits":0},{"from":"2024-11","to":"2024-12","commits":3},{"from":"2025-01","to":"2025-02","commits":0},{"from":"2025-03","to":"2025-04","commits":19},{"from":"2025-05","to":"2025-06","commits":0},{"from":"2025-07","to":"2025-08","commits":0},{"from":"2025-09","to":"2025-10","commits":0},{"from":"2025-11","to":"2025-12","commits":0},{"from":"2026-01","to":"2026-02","commits":67},{"from":"2026-03","to":"2026-04","commits":123},{"from":"2026-05","to":"2026-06","commits":36},{"from":"2026-07","to":"2026-08","commits":53},{"from":"2026-09","to":"2026-10","commits":0},{"from":"2026-11","to":"2027-01","commits":6}],"recent":[0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0],"through":"2027-01-01","moon":{"date":"2027-01-01","degrees":291,"estimated":false},"space":{"kp":2.67,"time":"2027-01-01T03:00:00.000Z"}}</metadata>
 <defs><clipPath id="tracks"><rect x="0" y="59" width="272" height="15"/></clipPath></defs>
 <style>
 .closed{opacity:1}.open{opacity:0}
@@ -50,18 +50,18 @@
 <path fill="#7066a1" d="M0 40h360v6h-360z"/>
 <path fill="#996fa7" d="M0 46h360v7h-360z"/>
 <path fill="#c585a0" d="M0 53h360v27h-360z"/>
-<g><title>waning crescent · 2026-12-31</title>
+<g><title>waning crescent · 2027-01-01</title>
 <g opacity=".09">
 <path fill="#88cafa" d="M151 2h1v1h-1zM146 3h11v1h-11zM143 4h17v1h-17zM142 5h19v1h-19zM141 6h21v1h-21zM139 7h25v1h-25zM139 8h25v1h-25zM138 9h27v1h-27zM137 10h29v1h-29zM136 11h31v1h-31zM136 12h31v1h-31zM136 13h31v1h-31zM135 14h33v1h-33zM135 15h33v1h-33zM135 16h33v1h-33zM135 17h33v1h-33zM135 18h33v1h-33zM134 19h35v1h-35zM135 20h33v1h-33zM135 21h33v1h-33zM135 22h33v1h-33zM135 23h33v1h-33zM135 24h33v1h-33zM136 25h31v1h-31zM136 26h31v1h-31zM136 27h31v1h-31zM137 28h29v1h-29zM138 29h27v1h-27zM139 30h25v1h-25zM139 31h25v1h-25zM141 32h21v1h-21zM142 33h19v1h-19zM143 34h17v1h-17zM146 35h11v1h-11zM151 36h1v1h-1z"/>
 </g>
 <g opacity=".14">
 <path fill="#8ee4ff" d="M151 5h1v1h-1zM146 6h11v1h-11zM144 7h15v1h-15zM143 8h17v1h-17zM142 9h19v1h-19zM141 10h21v1h-21zM140 11h23v1h-23zM139 12h25v1h-25zM139 13h25v1h-25zM138 14h27v1h-27zM138 15h27v1h-27zM138 16h27v1h-27zM138 17h27v1h-27zM138 18h27v1h-27zM137 19h29v1h-29zM138 20h27v1h-27zM138 21h27v1h-27zM138 22h27v1h-27zM138 23h27v1h-27zM138 24h27v1h-27zM139 25h25v1h-25zM139 26h25v1h-25zM140 27h23v1h-23zM141 28h21v1h-21zM142 29h19v1h-19zM143 30h17v1h-17zM144 31h15v1h-15zM146 32h11v1h-11zM151 33h1v1h-1z"/>
 </g>
-<path fill="#344b86" d="M151 9h4v1h-4zM151 10h6v1h-6zM150 11h8v1h-8zM150 12h9v1h-9zM150 13h10v1h-10zM150 14h11v1h-11zM150 15h11v1h-11zM150 16h12v1h-12zM150 17h12v1h-12zM150 18h12v1h-12zM150 19h12v1h-12zM150 20h12v1h-12zM150 21h12v1h-12zM150 22h12v1h-12zM150 23h11v1h-11zM150 24h11v1h-11zM150 25h10v1h-10zM150 26h9v1h-9z"/>
-<path fill="#e0f8f9" d="M148 9h3v1h-3zM146 10h5v1h-5zM145 11h5v1h-5zM144 12h6v1h-6zM143 13h7v1h-7zM142 14h8v1h-8zM142 15h8v1h-8zM141 16h9v1h-9zM141 17h9v1h-9zM141 18h9v1h-9zM141 19h9v1h-9zM141 20h9v1h-9zM141 21h9v1h-9zM141 22h9v1h-9zM142 23h8v1h-8zM142 24h8v1h-8z"/>
-<path fill="#b5e6ef" d="M143 25h7v1h-7zM144 26h6v1h-6z"/>
-<path fill="#2d427d" d="M150 27h8v1h-8zM151 28h6v1h-6zM151 29h4v1h-4z"/>
-<path fill="#98c9e9" d="M145 27h5v1h-5zM146 28h5v1h-5zM148 29h3v1h-3z"/>
+<path fill="#344b86" d="M150 9h5v1h-5zM150 10h7v1h-7zM149 11h9v1h-9zM149 12h10v1h-10zM148 13h12v1h-12zM148 14h13v1h-13zM148 15h13v1h-13zM148 16h14v1h-14zM148 17h14v1h-14zM148 18h14v1h-14zM148 19h14v1h-14zM148 20h14v1h-14zM148 21h14v1h-14zM148 22h14v1h-14zM148 23h13v1h-13zM148 24h13v1h-13zM148 25h12v1h-12zM149 26h10v1h-10z"/>
+<path fill="#e0f8f9" d="M148 9h2v1h-2zM146 10h4v1h-4zM145 11h4v1h-4zM144 12h5v1h-5zM143 13h5v1h-5zM142 14h6v1h-6zM142 15h6v1h-6zM141 16h7v1h-7zM141 17h7v1h-7zM141 18h7v1h-7zM141 19h7v1h-7zM141 20h7v1h-7zM141 21h7v1h-7zM141 22h7v1h-7zM142 23h6v1h-6zM142 24h6v1h-6z"/>
+<path fill="#b5e6ef" d="M143 25h5v1h-5zM144 26h5v1h-5z"/>
+<path fill="#2d427d" d="M149 27h9v1h-9zM150 28h7v1h-7zM150 29h5v1h-5z"/>
+<path fill="#98c9e9" d="M145 27h4v1h-4zM146 28h4v1h-4zM148 29h2v1h-2z"/>
 <g opacity=".16">
 <path fill="#4e81ac" d="M146 16h1v1h-1zM145 17h3v1h-3zM144 18h5v1h-5zM145 19h3v1h-3zM146 20h1v1h-1zM149 22h1v1h-1zM148 23h3v1h-3zM149 24h1v1h-1zM155 13h1v1h-1zM154 14h3v1h-3zM155 15h1v1h-1z"/>
 </g>
@@ -316,7 +316,7 @@
 <path fill="#ff89b8" d="M263 73h3v2h-3z"/>
 <path fill="#2e3261" d="M271 73h3v2h-3z"/>
 </g>
-<g><title>2026-11 to 2026-12 · 6 commits</title>
+<g><title>2026-11 to 2027-01 · 6 commits</title>
 <path fill="#191a3a" d="M275 43h15v37h-15zM278 41h9v2h-9z"/>
 <path fill="#34346c" d="M275 43h3v37h-3z"/>
 <path fill="#494d90" d="M275 43h15v1h-15z"/>
