@@ -20,9 +20,9 @@
 
 **The train** carries four weeks. Each carriage has seven windows. A gold window means I committed code that day. The newest day is next to the headlight on the right.
 
-**The moon** changes every night. On 1 Jan 2027 at 21:00 in India, the scene shows a waning crescent moon. I use [US Naval Observatory](https://aa.usno.navy.mil/data/api) phase times to draw it.
+**The moon** changes every night. On 2 Jan 2027 at 21:00 in India, the scene shows a waning crescent moon. I use [US Naval Observatory](https://aa.usno.navy.mil/data/api) phase times to draw it.
 
-**The northern lights** visit this fictional rooftop when [NOAA’s global Kp index](https://www.spaceweather.gov/products/planetary-k-index) reaches 5. The latest reading here was Kp 3.33 for the interval starting 1 Jan 2027 at 15:00 UTC.
+**The northern lights** visit this fictional rooftop when [NOAA’s global Kp index](https://www.spaceweather.gov/products/planetary-k-index) reaches 5. The latest reading here was Kp 2 for the interval starting 2 Jan 2027 at 03:00 UTC.
 
 <details>
 <summary>2 commits on 2 days in the 28 days through 2 Jan 2027</summary>
